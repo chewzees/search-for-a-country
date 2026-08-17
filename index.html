@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Global Region Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="content">
+    <div class="top-bar">
+      <h1>🌍 Global Region Explorer</h1>
+      <div class="controls">
+        <select id="region-selector">
+          <option value="">Select Region</option>
+          <option value="africa">Africa</option>
+          <option value="americas">Americas</option>
+          <option value="asia">Asia</option>
+          <option value="europe">Europe</option>
+          <option value="oceania">Oceania</option>
+        </select>
+
+        <input type="text" id="search-input" placeholder="Search country...">
+
+        <button id="dark-toggle">🌙 Dark Mode</button>
+      </div>
+    </div>
+
+    <div id="results-container"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
